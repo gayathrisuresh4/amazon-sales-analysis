@@ -38,6 +38,10 @@ Explores sales and quantity patterns across customer regions.
 ### 3. Customer & Regional Analysis
 ![Customer & Regional Analysis](Customer & Regional Analysis.png)
 
+## Project Presentation
+
+[View Amazon Sales Analysis Presentation](Main_Project.pptx)
+
 ## Project File
 `project.pbix`
 
