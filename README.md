@@ -26,6 +26,17 @@ Explores sales and quantity patterns across customer regions.
 - Data Modeling
 - DAX Calculations
 - Interactive Dashboard Design
+- 
+## Dashboard Preview
+
+### 1. Sales Overview
+![Sales Overview](Sales Overview.png)
+
+### 2. Product & Category Analysis
+![Product & Category Analysis](Product & Category Analysis.png)
+
+### 3. Customer & Regional Analysis
+![Customer & Regional Analysis](Customer & Regional Analysis.png)
 
 ## Project File
 `project.pbix`
